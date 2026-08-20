@@ -1,0 +1,93 @@
+<footer class="footer">
+  <div class="container">
+    <span class="wordmark">
+      <span class="wordmark__mark" aria-hidden="true">{{derived.initials}}</span>
+      <span class="wordmark__name">{{business.name}}</span>
+    </span>
+
+    <div class="footer__cols">
+      <div>
+        <h4>{{copy.footerPages}}</h4>
+        <ul>
+          <li><a class="link-underline" href="index.html">Home</a></li>
+          <li><a class="link-underline" href="services.html">{{copy.navServices}}</a></li>
+          <li><a class="link-underline" href="about.html">{{copy.navAbout}}</a></li>
+          <li><a class="link-underline" href="contact.html">{{copy.navContact}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>{{copy.footerServices}}</h4>
+        <ul>
+          {{#each business.services}}
+          <li><a class="link-underline" href="services.html">{{name}}</a></li>
+          {{/each}}
+        </ul>
+      </div>
+      <div>
+        <h4>{{copy.footerContact}}</h4>
+        <ul>
+          {{#if business.phone}}<li><a class="link-underline" href="tel:{{derived.tel}}">{{business.phone}}</a></li>{{/if}}
+          {{#if business.email}}<li><a class="link-underline" href="mailto:{{business.email}}">{{business.email}}</a></li>{{/if}}
+          {{#if business.address_line}}<li><address>{{business.address_line}}</address></li>{{/if}}
+          {{#unless business.address_line}}{{#if derived.location}}<li><address>{{derived.location}}</address></li>{{/if}}{{/unless}}
+        </ul>
+      </div>
+      <!-- Opening hours are the operational carve-out. With nothing from the
+           pipeline the niche's sample values render and the disclosure in the
+           base row widens to say so. An explicit [] drops this column AND
+           narrows the disclosure back, so a studio that suppresses its hours
+           does not ship a page apologising for hours it never showed. -->
+      {{#if business.hours}}
+      <div>
+        <h4>{{copy.labelHours}}</h4>
+        <dl class="hours">
+          {{#each business.hours}}
+          <div><dt>{{day}}</dt><dd>{{time}}</dd></div>
+          {{/each}}
+        </dl>
+      </div>
+      {{/if}}
+    </div>
+
+    <div class="footer__base">
+      <span>&copy; {{meta.year}} {{business.name}}. {{copy.footerRights}}</span>
+      {{#if business.hours}}<span>{{copy.footerSampleHours}}</span>{{/if}}
+      {{#unless business.hours}}<span>{{copy.footerSample}}</span>{{/unless}}
+    </div>
+  </div>
+</footer>
+
+<script>
+// Two behaviours only: the nav bar's scrolled state and the mobile menu.
+// No framework, no dependencies, no external requests. The questions block is
+// native <details>, so there is nothing to wire up for it.
+(function () {
+  var nav = document.querySelector('[data-nav]');
+  var links = document.querySelector('[data-nav-links]');
+  var openBtn = document.querySelector('[data-nav-open]');
+  var closeBtn = document.querySelector('[data-nav-close]');
+
+  if (nav && links && openBtn && closeBtn) {
+    var onScroll = function () {
+      nav.dataset.scrolled = window.scrollY > 8 ? 'true' : 'false';
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    var setMenu = function (open) {
+      links.dataset.open = open ? 'true' : 'false';
+      openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.style.overflow = open ? 'hidden' : '';
+      (open ? closeBtn : openBtn).focus();
+    };
+    openBtn.addEventListener('click', function () { setMenu(true); });
+    closeBtn.addEventListener('click', function () { setMenu(false); });
+    links.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && links.dataset.open === 'true') setMenu(false);
+    });
+  }
+})();
+</script>

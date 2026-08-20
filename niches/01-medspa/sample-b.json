@@ -1,0 +1,67 @@
+{
+  "_comment": "Deliberately awkward second fill: a 52-character trading name, nine treatments including two that are deliberately outside the blurb map AND adjacent to each other (so the shared fallback is seen in the worst case it can occur in), no tagline, no logo, no address, no email, no service area, and hours explicitly suppressed. This is what proves the files are a template rather than a one-off.",
+  "business": {
+    "name": "The Northbank Skin & Aesthetic Medicine Clinic Group",
+    "tagline": null,
+    "city": "Newcastle upon Tyne",
+    "region": "Tyne and Wear",
+    "country": "United Kingdom",
+    "address_line": null,
+    "phone": "+44 191 604 8871",
+    "email": null,
+    "website": null,
+    "logo": null,
+    "services": [
+      {
+        "name": "Consultation",
+        "blurb": null
+      },
+      {
+        "name": "Skin analysis",
+        "blurb": null
+      },
+      {
+        "name": "Chemical peels",
+        "blurb": null
+      },
+      {
+        "name": "Microneedling",
+        "blurb": null
+      },
+      {
+        "name": "Laser hair removal",
+        "blurb": null
+      },
+      {
+        "name": "Pigmentation",
+        "blurb": null
+      },
+      {
+        "name": "Scalp and hairline consultations",
+        "blurb": null
+      },
+      {
+        "name": "Post-operative skin support",
+        "blurb": null
+      },
+      {
+        "name": "Cosmetic tattoo removal",
+        "blurb": null
+      },
+      {
+        "name": "Bridal preparation",
+        "blurb": null
+      }
+    ],
+    "service_area": null,
+    "hours": []
+  },
+  "theme": {
+    "accent": null,
+    "rotation": 0
+  },
+  "meta": {
+    "lang": "en",
+    "slug": null
+  }
+}

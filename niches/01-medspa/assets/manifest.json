@@ -1,0 +1,9 @@
+{
+  "_comment": "Five slots per rotation. The contact page deliberately carries no photograph — it has a form, an address and the hours, and an image there would be an image chosen to fill space. r0 reads timber-and-material (dark hero, wood reception, cream texture); r1 reads light-and-stone (warm corner, leaf shadow, linen). Both are warm, so a single object-position rule per slot holds for either.",
+  "rotations": [
+    { "hero": "img/r0-hero.webp", "room": "img/r0-room.webp",
+      "detail": "img/r0-detail.webp", "cta": "img/r0-cta.webp", "skin": "img/r0-skin.webp" },
+    { "hero": "img/r1-hero.webp", "room": "img/r1-room.webp",
+      "detail": "img/r1-detail.webp", "cta": "img/r1-cta.webp", "skin": "img/r1-skin.webp" }
+  ]
+}

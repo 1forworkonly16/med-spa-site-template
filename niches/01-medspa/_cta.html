@@ -1,0 +1,26 @@
+<section class="container" style="padding-bottom: var(--section-y)">
+  <div class="cta-card">
+    <div class="cta-card__body">
+      <h2>{{copy.ctaHeading}}</h2>
+      <p>{{copy.ctaBody}}</p>
+
+      <div class="cta-card__actions">
+        <a class="btn" href="contact.html">
+          {{copy.navCta}}
+          <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M9 1l4 4-4 4M13 5H0" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+        {{#if business.phone}}<a class="btn btn--ghost" href="tel:{{derived.tel}}">{{business.phone}}</a>{{/if}}
+      </div>
+
+      {{#if business.email}}
+      <div class="contact-list">
+        <a class="link-underline" href="mailto:{{business.email}}">{{business.email}}</a>
+      </div>
+      {{/if}}
+    </div>
+
+    <figure class="cta-card__media">
+      <img src="{{img.cta}}" alt="{{copy.galleryCap4}}" width="1200" height="900" loading="lazy">
+    </figure>
+  </div>
+</section>

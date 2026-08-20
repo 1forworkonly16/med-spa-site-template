@@ -1,0 +1,6 @@
+{
+  "_comment": "The floor: a name and nothing else. Every other field falls back to the niche default, and the page still builds and still passes verify. Run this one first — it shows you what the pipeline may safely omit.",
+  "business": {
+    "name": "Aster Skin Studio"
+  }
+}

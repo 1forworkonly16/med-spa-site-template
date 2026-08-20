@@ -1,0 +1,26 @@
+{
+  "_comment": "Fictional studio used to preview the template. Not a real business.",
+  "business": {
+    "name": "Maren & Vale",
+    "tagline": "Skin treated slowly, and only when it is the right thing to do.",
+    "city": "Bath",
+    "region": "Somerset",
+    "country": "United Kingdom",
+    "address_line": "11 Margaret's Buildings, Bath BA1 2LP",
+    "phone": "+44 1225 447 206",
+    "email": "studio@marenandvale.example",
+    "website": null,
+    "logo": null,
+    "services": [
+      { "name": "Consultation", "blurb": null },
+      { "name": "Facials", "blurb": null },
+      { "name": "Chemical peels", "blurb": null },
+      { "name": "Microneedling", "blurb": null },
+      { "name": "LED light therapy", "blurb": null },
+      { "name": "Skin health plans", "blurb": null }
+    ],
+    "service_area": ["Bath", "Bradford-on-Avon", "Corsham", "Keynsham"]
+  },
+  "theme": { "accent": null, "rotation": null },
+  "meta": { "lang": "en", "slug": null }
+}

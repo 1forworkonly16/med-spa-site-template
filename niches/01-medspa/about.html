@@ -1,0 +1,71 @@
+<html lang="{{meta.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{copy.pageAboutTitle}} — {{business.name}}</title>
+<meta name="description" content="{{copy.pageAboutIntro}}">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../_assets/favicon.svg" type="image/svg+xml">
+<style>{{!styles}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{{> nav}}
+
+<main id="main">
+
+<section class="page-head container">
+  <p class="label">{{business.name}}</p>
+  <h1 style="margin-top: var(--sp-4)">{{copy.pageAboutTitle}}</h1>
+  <p>{{copy.pageAboutIntro}}</p>
+</section>
+
+<section class="container" style="padding-bottom: var(--section-y)">
+  <div class="about__grid">
+    <h2>{{copy.aboutHeading}}</h2>
+    <div class="prose">
+      <p>{{copy.aboutBody1}}</p>
+      <p>{{copy.aboutBody2}}</p>
+    </div>
+  </div>
+
+  <figure class="shot">
+    <img src="{{img.skin}}" alt="{{copy.galleryCap5}}" width="1200" height="900" loading="lazy">
+  </figure>
+</section>
+
+<!-- The three commitments, as a ruled list rather than a grid of tinted
+     boxes. Deliberately unnumbered — this site carries no numbered sequence
+     anywhere (rule 3). -->
+<section class="container" style="padding-bottom: var(--section-y)">
+  <div class="index" style="margin-top: 0">
+    <div class="index__row">
+      <h3 class="index__name">{{copy.aboutValue1Head}}</h3>
+      <p class="index__blurb">{{copy.aboutValue1Body}}</p>
+    </div>
+    <div class="index__row">
+      <h3 class="index__name">{{copy.aboutValue2Head}}</h3>
+      <p class="index__blurb">{{copy.aboutValue2Body}}</p>
+    </div>
+    <div class="index__row">
+      <h3 class="index__name">{{copy.aboutValue3Head}}</h3>
+      <p class="index__blurb">{{copy.aboutValue3Body}}</p>
+    </div>
+  </div>
+</section>
+
+<!-- Slot 7 again, identical treatment: a labelled ruled strip. -->
+<section class="container">
+  <div class="reviews">
+    <p class="label">{{copy.reviewsLabel}}</p>
+    <p>{{copy.reviewsBody}}</p>
+  </div>
+</section>
+
+{{> cta}}
+
+</main>
+
+{{> footer}}
+</body>
+</html>

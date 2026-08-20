@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Med spa sample-site template — prospect data",
+  "description": "Everything this template can use. business.name is the only required field; every other field has a defined behaviour when absent, so a payload carrying nothing but a name still produces a complete four-page site. null, \"\" and an omitted key all mean \"not supplied\" and fall back to the niche default. An empty array [] is different: it means \"omit this component entirely\". Keys naming a claim about the business (reviews, ratings, years, counts, credentials, and the niche-specific list in CLAUDE.md) are rejected outright at any depth.",
+  "type": "object",
+  "required": [
+    "business"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "business": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Trading name. Renders in the nav wordmark, the footer and the page titles. The only field with no fallback. Also seeds the image rotation and the URL slug."
+        },
+        "tagline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The h1 on the homepage. Absent -> the niche default headline. Keep it under about 60 characters; the hero type is very large. Must not contain a claim — see the never-supply list."
+        },
+        "city": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Absent -> the location line and its fact drop out."
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "State / province / county. Joined to city as \"City, Region\" wherever a location is shown."
+        },
+        "address_line": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "One-line street address. Absent -> contact block and footer fall back to city + region."
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "As it should be displayed; the tel: link is derived. Absent -> the nav button becomes \"Book a consultation\" and links to the contact page."
+        },
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Absent -> mailto entries are dropped from the CTA card, the footer and the contact page."
+        },
+        "logo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL or path to a logo image. Absent -> a wordmark of initials in a solid block beside the name."
+        },
+        "services": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "The treatments. Absent -> 6 niche defaults. An entry is { \"name\": \"...\", \"blurb\": null }; leave blurb null and the template looks it up in strings.json -> serviceBlurbs (46 entries) before falling back to a generic line. The layout is designed for 3-6 and gets long past 8.",
+          "items": {
+            "type": "object",
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "blurb": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "service_area": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Places served. Absent or [] -> the \"Areas served\" block is omitted entirely."
+        },
+        "hours": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Opening hours, the one operational placeholder this family allows. Absent -> the niche sample hours render and the footer disclosure says so. [] -> hours are dropped everywhere and the disclosure narrows back.",
+          "items": {
+            "type": "object",
+            "required": [
+              "day",
+              "time"
+            ],
+            "properties": {
+              "day": {
+                "type": "string"
+              },
+              "time": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "lang": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "BCP-47 language tag for <html lang>. Default \"en\"."
+        },
+        "slug": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Output folder name. Absent -> slugified business name."
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "rotation": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Which of the two curated photo sets to use (0 or 1). Absent -> chosen from a hash of the business name, so a given business always gets the same one."
+        },
+        "accent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Accepted and ignored. The palette is fixed and calibrated against the design reference."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+<html lang="{{meta.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{copy.pageServicesTitle}} — {{business.name}}</title>
+<meta name="description" content="{{copy.pageServicesIntro}}">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../_assets/favicon.svg" type="image/svg+xml">
+<style>{{!styles}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{{> nav}}
+
+<main id="main">
+
+<section class="page-head container">
+  <p class="label">{{business.name}}</p>
+  <h1 style="margin-top: var(--sp-4)">{{copy.pageServicesTitle}}</h1>
+  <p>{{copy.pageServicesIntro}}</p>
+</section>
+
+<!-- The same ruled index as the homepage, at full width because this page has
+     no second column competing with it. Same shape, more room — not a
+     different component. -->
+<section class="container" style="padding-bottom: var(--section-y)">
+  <div class="index" style="margin-top: 0">
+    {{#each business.services}}
+    <div class="index__row">
+      <h3 class="index__name">{{name}}</h3>
+      <p class="index__blurb">{{blurb}}</p>
+    </div>
+    {{/each}}
+  </div>
+
+  <p style="margin-top: var(--sp-7); color: var(--c-muted)">{{copy.pageServicesNote}}</p>
+</section>
+
+<section class="container" style="padding-bottom: var(--section-y)">
+  <figure>
+    <img src="{{img.detail}}" alt="{{copy.galleryCap3}}" width="1400" height="933" loading="lazy"
+         style="width: 100%; height: clamp(15rem, 32vw, 28rem); object-fit: cover; object-position: 50% 50%">
+  </figure>
+</section>
+
+{{> cta}}
+
+</main>
+
+{{> footer}}
+</body>
+</html>

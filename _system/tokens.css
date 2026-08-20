@@ -1,0 +1,78 @@
+/* ============================================================================
+   Shared primitives — niche-agnostic.
+   Palette and type live in each niche's theme.css; nothing here names a colour
+   except through a var the theme is required to define.
+   ========================================================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img, picture, svg { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+
+:root {
+  /* Spacing — a deliberate scale, not arbitrary steps. */
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;   --sp-3: 0.75rem;  --sp-4: 1rem;
+  --sp-5: 1.5rem;   --sp-6: 2rem;     --sp-7: 3rem;     --sp-8: 4rem;
+  --sp-9: 6rem;     --sp-10: 8rem;    --sp-11: 11rem;
+
+  /* Section rhythm scales with the viewport but never collapses. */
+  --section-y: clamp(4.5rem, 9.5vw, 11rem);
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --measure: 62ch;
+
+  --container: 1240px;
+  --container-narrow: 860px;
+
+  /* Motion — transform and opacity only. */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur: 320ms;
+  --dur-slow: 620ms;
+}
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.container--narrow { max-width: var(--container-narrow); }
+.section { padding-block: var(--section-y); }
+
+/* Screen-reader-only, but focusable for skip links. */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; top: var(--sp-3); left: var(--sp-3); z-index: 100;
+  padding: var(--sp-3) var(--sp-4); transform: translateY(-200%);
+  background: var(--c-ink); color: var(--c-paper);
+  transition: transform var(--dur) var(--ease);
+}
+.skip-link:focus-visible { transform: translateY(0); }
+
+/* One focus treatment for the whole system; themes recolour via --c-accent. */
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+}
+
+/* Staggered page-load reveal. Opt in per element with .reveal + --i. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(1.25rem);
+    animation: reveal var(--dur-slow) var(--ease) forwards;
+    animation-delay: calc(var(--i, 0) * 90ms);
+  }
+  @keyframes reveal { to { opacity: 1; transform: none; } }
+}

@@ -1,0 +1,4 @@
+node_modules/
+out/
+temporary screenshots/
+.make-site-input.json

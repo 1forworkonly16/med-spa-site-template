@@ -1,0 +1,187 @@
+<html lang="{{meta.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{business.name}} — {{copy.heroKicker}}</title>
+<meta name="description" content="{{business.tagline}} {{copy.heroSubDefault}}">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../_assets/favicon.svg" type="image/svg+xml">
+<style>{{!styles}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{{> nav}}
+
+<main id="main">
+
+<!-- 1 — Hero. Type on the blush ground, photograph running to the right
+     viewport edge behind the donor's 14px gutter. Nothing is set over the
+     image, so the hash-chosen rotation cannot break the headline (rule 7).
+     This carries the page's only eyebrow (rule 2). -->
+<section class="hero container">
+  <div class="hero__grid">
+    <div>
+      <p class="label reveal">{{copy.heroKicker}}{{#if derived.location}} — {{derived.location}}{{/if}}</p>
+      <h1 class="hero__head reveal" style="--i: 1">{{business.tagline}}</h1>
+      <p class="hero__sub reveal" style="--i: 2">{{copy.heroSubDefault}}</p>
+
+      <div class="hero__actions reveal" style="--i: 3">
+        <a class="btn" href="contact.html">
+          {{copy.heroPrimary}}
+          <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M9 1l4 4-4 4M13 5H0" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="services.html">{{copy.heroSecondary}}</a>
+      </div>
+
+      <!-- Slot 3 of the shared vocabulary — the facts strip, folded into one
+           line rather than given a band of its own. -->
+      <p class="hero__meta reveal" style="--i: 4">
+        <span>{{copy.metaConsult}}</span>
+        <span>{{copy.metaUnhurried}}</span>
+        {{#if business.address_line}}<span>{{business.address_line}}</span>{{/if}}
+        {{#unless business.address_line}}{{#if derived.location}}<span>{{derived.location}}</span>{{/if}}{{/unless}}
+      </p>
+    </div>
+
+    <figure class="hero__media reveal" style="--i: 2">
+      <img src="{{img.hero}}" alt="{{copy.galleryCap1}}" width="1400" height="1750">
+    </figure>
+  </div>
+</section>
+
+<!-- 2 — Treatments as a ruled index. The donor's own language: a hairline
+     above the heading, then rows separated by hairlines. No tinted cards, no
+     radius (rule 4), and no numbering — a treatment list has no order
+     (rule 3, satisfied on this site by having none at all). -->
+<section class="section container">
+  <div class="ruled" style="padding-top: var(--sp-6)">
+    <div class="sec-head">
+      <h2>{{copy.treatmentsHeading}}</h2>
+      <p>{{copy.treatmentsIntro}}</p>
+    </div>
+
+    <div class="index">
+      {{#each business.services}}
+      <div class="index__row">
+        <h3 class="index__name">{{name}}</h3>
+        <p class="index__blurb">{{blurb}}</p>
+      </div>
+      {{/each}}
+    </div>
+
+    <p style="margin-top: var(--sp-6)">
+      <a class="link-underline" href="services.html">{{copy.treatmentsMore}}</a>
+    </p>
+  </div>
+</section>
+
+<!-- 3 — The dominant moment (rule 5). One full-bleed charcoal band and the
+     only one on the page. It carries the studio's single honest commitment
+     and what actually happens across three appointments — as prose, not as a
+     numbered 01/02/03 triad. -->
+<section class="band">
+  <div class="container">
+    <h2 class="band__statement">{{copy.bandStatement}}</h2>
+
+    <div class="band__cols">
+      <div>
+        <h3>{{copy.bandCol1Head}}</h3>
+        <p>{{copy.bandCol1Body}}</p>
+      </div>
+      <div>
+        <h3>{{copy.bandCol2Head}}</h3>
+        <p>{{copy.bandCol2Body}}</p>
+      </div>
+      <div>
+        <h3>{{copy.bandCol3Head}}</h3>
+        <p>{{copy.bandCol3Body}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 — About, with the homepage's one wide photograph folded in beneath it
+     rather than given a gallery section of its own (rules 6 and 11). -->
+<section class="section container">
+  <div class="about__grid">
+    <h2>{{copy.aboutHeading}}</h2>
+    <div class="prose">
+      <p>{{copy.aboutBody1}}</p>
+      <p>{{copy.aboutBody2}}</p>
+      <p><a class="link-underline" href="about.html">{{copy.aboutMore}}</a></p>
+    </div>
+  </div>
+
+  <figure class="shot">
+    <img src="{{img.room}}" alt="{{copy.galleryCap2}}" width="2000" height="880" loading="lazy">
+  </figure>
+</section>
+
+<!-- 5 — Hours and questions, on the third ground tone. Without the tone shift
+     this reads as a third repeat of the two sections above it, which is
+     anti-generic rule 1 exactly. Native <details>; nothing a scanner needs is
+     behind a click (rule 10). -->
+<section class="section care">
+  <div class="container">
+    <div class="care__grid">
+      <!-- The heading has to follow the data. A studio that suppresses its
+           hours with an explicit [] must not be given a section headed
+           "Hours and questions" with no hours under it. -->
+      <div>
+        {{#if business.hours}}
+        <h2>{{copy.careHeading}}</h2>
+        <p style="margin-top: var(--sp-5); color: var(--c-muted)">{{copy.careIntro}}</p>
+        <dl class="hours" style="margin-top: var(--sp-7)">
+          {{#each business.hours}}
+          <div><dt>{{day}}</dt><dd>{{time}}</dd></div>
+          {{/each}}
+        </dl>
+        {{/if}}
+        {{#unless business.hours}}
+        <h2>{{copy.careHeadingNoHours}}</h2>
+        <p style="margin-top: var(--sp-5); color: var(--c-muted)">{{copy.careIntroNoHours}}</p>
+        {{/unless}}
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>{{copy.faq1Q}}</summary>
+          <p>{{copy.faq1A}}</p>
+        </details>
+        <details>
+          <summary>{{copy.faq2Q}}</summary>
+          <p>{{copy.faq2A}}</p>
+        </details>
+        <details>
+          <summary>{{copy.faq3Q}}</summary>
+          <p>{{copy.faq3A}}</p>
+        </details>
+        <details>
+          <summary>{{copy.faq4Q}}</summary>
+          <p>{{copy.faq4A}}</p>
+        </details>
+        <details>
+          <summary>{{copy.faq5Q}}</summary>
+          <p>{{copy.faq5A}}</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Slot 7 — testimonials. A visibly labelled ruled strip, not a section and
+     not a dashed panel (rule 9). Reviews are never fabricated. -->
+<section class="container">
+  <div class="reviews">
+    <p class="label">{{copy.reviewsLabel}}</p>
+    <p>{{copy.reviewsBody}}</p>
+  </div>
+</section>
+
+{{> cta}}
+
+</main>
+
+{{> footer}}
+</body>
+</html>

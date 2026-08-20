@@ -1,0 +1,202 @@
+{
+  "_comment": "Every string the med spa template renders. Nothing here claims a result, a price, a credential, a rating or a count — see NOTES.md for the full banned list. Opening hours are the one operational placeholder, and the footer discloses them.",
+  "theme": {
+    "accent": null,
+    "rotation": null
+  },
+  "business": {
+    "name": "Your Studio",
+    "tagline": "Considered skin treatment, without the hard sell.",
+    "hours": [
+      {
+        "day": "Monday — Tuesday",
+        "time": "10:00–18:00"
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00–20:00"
+      },
+      {
+        "day": "Thursday — Friday",
+        "time": "10:00–18:00"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00–16:00"
+      },
+      {
+        "day": "Sunday",
+        "time": "Closed"
+      }
+    ]
+  },
+  "copy": {
+    "navServices": "Treatments",
+    "navAbout": "The studio",
+    "navContact": "Contact",
+    "navCta": "Book a consultation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "heroKicker": "Aesthetics studio",
+    "heroSubDefault": "Facials, skin treatments and unhurried aftercare. Every course begins with a consultation, and nothing is booked before it has been discussed.",
+    "heroPrimary": "Book a consultation",
+    "heroSecondary": "See treatments",
+    "metaConsult": "Consultation first, always",
+    "metaUnhurried": "Appointments that run to time",
+    "treatmentsHeading": "Treatments",
+    "treatmentsIntro": "What the studio offers, and what each one actually involves. Which of these suits you — if any — is something to decide at consultation rather than from a page.",
+    "treatmentsMore": "See all treatments",
+    "bandStatement": "Nothing is booked before it has been discussed.",
+    "bandCol1Head": "The consultation",
+    "bandCol1Body": "The first appointment is a conversation and a proper look at your skin. You will be told plainly if a treatment is not appropriate for you, or if the sensible answer is to leave things alone for now.",
+    "bandCol2Head": "The appointment",
+    "bandCol2Body": "Treatments run to time. Before anything begins you will be told what is being used, what it will feel like, and what to expect for the rest of the day.",
+    "bandCol3Head": "Afterwards",
+    "bandCol3Body": "Aftercare is written down rather than recited at the door. If something does not feel right between appointments, call the studio instead of waiting for the next one.",
+    "aboutHeading": "Time enough to do it properly",
+    "aboutBody1": "The approach is a simple one: enough time in each appointment to do the work properly and to answer a question when it comes up. Consultations are not squeezed, and treatments are not rushed to fit a schedule.",
+    "aboutBody2": "It also means the answer is sometimes no. Not every treatment suits every person, and a studio that says yes to everything is not being careful with anybody. If something is not right for you, you will be told, and you will not be sold an alternative on the spot to fill the slot.",
+    "aboutMore": "More about the studio",
+    "careHeading": "Hours and questions",
+    "careIntro": "When the studio is open, and the things people usually want to know before a first appointment.",
+    "faq1Q": "Do I need a consultation before booking a treatment?",
+    "faq1A": "Yes. It is a short appointment on its own, and it exists so that whatever follows is chosen for your skin rather than picked from a list. If it turns out nothing here is right for you, that is a perfectly acceptable outcome and there is no charge for saying so.",
+    "faq2Q": "How long should I set aside?",
+    "faq2A": "A consultation is short. Treatments vary a good deal, so the length of yours is confirmed when it is booked rather than estimated here — you will know before you arrive, not on the day.",
+    "faq3Q": "What should I do before I come in?",
+    "faq3A": "Come with your skin as it normally is, and bring a list of anything you are currently using or taking. If you are unsure whether something is relevant, mention it anyway; it is easier to rule out in the room.",
+    "faq4Q": "Can I wear make-up afterwards?",
+    "faq4A": "It depends entirely on the treatment, so it is covered specifically in your aftercare rather than answered in general here. You will leave knowing what applies to you.",
+    "faq5Q": "What if I need to change or cancel an appointment?",
+    "faq5A": "Call or email as early as you can. A slot given back in good time is a slot someone else can use.",
+    "reviewsLabel": "Client reviews",
+    "reviewsBody": "This strip is reserved for your own reviews, in your clients' words. Nothing on this page is invented, so it stays empty until you supply real ones.",
+    "ctaHeading": "Start with a consultation",
+    "ctaBody": "Tell the studio what you have been thinking about. You will get an honest answer about whether it is something to pursue, and what it would involve if it is.",
+    "pageServicesTitle": "Treatments",
+    "pageServicesIntro": "The full list, with what each one involves. None of it is bookable without a consultation first.",
+    "pageServicesNote": "Availability of any individual treatment is confirmed at consultation. If something you are looking for is not listed, ask — it is better to be told plainly that it is not offered here than to be sold something adjacent.",
+    "pageAboutTitle": "The studio",
+    "pageAboutIntro": "How the studio runs, and what to expect from it.",
+    "aboutValue1Head": "Consultation first",
+    "aboutValue1Body": "No treatment is booked from a description alone. The first appointment exists to work out whether there is anything worth doing at all.",
+    "aboutValue2Head": "Time that is actually yours",
+    "aboutValue2Body": "The time booked is the time you get, and it is not shortened to fit somebody else in.",
+    "aboutValue3Head": "Plain answers",
+    "aboutValue3Body": "You will be told what is being used and what it does. Where the honest answer is that something is unlikely to help, that is the answer you will get.",
+    "pageContactTitle": "Contact",
+    "pageContactIntro": "Get in touch to arrange a consultation, or to ask something before you do.",
+    "formIntro": "Send a message and the studio will come back to you. Nothing detailed about your skin needs to go in here — that is what the consultation is for.",
+    "formName": "Name",
+    "formEmail": "Email",
+    "formPhone": "Phone (optional)",
+    "formMessage": "Message",
+    "formSubmit": "Send message",
+    "formNote": "This is a design sample, so the form is not connected to anything yet.",
+    "labelHours": "Opening hours",
+    "labelPhone": "Phone",
+    "labelEmail": "Email",
+    "labelAddress": "Address",
+    "labelAreas": "Areas served",
+    "footerPages": "Pages",
+    "footerServices": "Treatments",
+    "footerContact": "Contact",
+    "footerRights": "All rights reserved.",
+    "footerSample": "Design sample — placeholder photography",
+    "footerSampleHours": "Design sample — placeholder photography and opening hours",
+    "careHeadingNoHours": "Questions",
+    "careIntroNoHours": "The things people usually want to know before a first appointment."
+  },
+  "_galleryCapsComment": "Alt text is a caption as far as a screen reader is concerned, so it falls under the rule that stock photography must never be captioned as the prospect's own premises. Every entry is descriptive and non-possessive. Keyed by rotation because the two sets show genuinely different subjects. cap1 hero, cap2 room, cap3 detail, cap4 cta, cap5 skin.",
+  "galleryCaps": [
+    [
+      "A room lined with dark timber panelling, a low armchair beside a plant",
+      "A reception area panelled in pale wood, with a stone counter and seating",
+      "A smear of white cream across a soft blush surface",
+      "A dark glass dropper bottle on a turned wooden stand in low sunlight",
+      "Daylight from a window falling across a plastered wall"
+    ],
+    [
+      "A quiet corner with a round marble table, a bentwood chair and a window",
+      "A long stone bench against a plain wall in soft daylight",
+      "Two white ceramic vessels standing against folded linen",
+      "Leaf shadows falling across a mottled cream stone surface",
+      "A close view of skin in warm, even light"
+    ]
+  ],
+  "serviceBlurbFallback": "Offered at the studio; what it involves is covered at consultation.",
+  "serviceBlurbs": {
+    "Consultation": "A short appointment on its own. Your skin is looked at properly, you say what has been bothering you, and between you a plan is agreed — including, sometimes, the plan to do nothing yet.",
+    "Facials": "A treatment built around your skin on the day rather than a fixed routine. What goes into it is decided in the room, not at the point of booking.",
+    "Facial": "A treatment built around your skin on the day rather than a fixed routine. What goes into it is decided in the room, not at the point of booking.",
+    "Chemical peels": "A resurfacing treatment applied in a graded course. Strength is stepped up only as your skin tolerates it, and the schedule is set at consultation.",
+    "Skin peels": "A resurfacing treatment applied in a graded course. Strength is stepped up only as your skin tolerates it, and the schedule is set at consultation.",
+    "Microneedling": "A controlled needling treatment, usually run as a short course spaced several weeks apart. Suitability is assessed in person first.",
+    "Dermaplaning": "Physical exfoliation using a sterile blade, often combined with a facial in the same appointment. Not appropriate for every skin type.",
+    "Microdermabrasion": "Mechanical exfoliation of the surface layer. Typically used as part of a course rather than as a one-off.",
+    "Laser hair removal": "A course of sessions spaced to follow the hair growth cycle. A patch test comes first, and the number of sessions is discussed rather than promised.",
+    "IPL": "Intense pulsed light, delivered as a course. A patch test is carried out before any full treatment is booked.",
+    "LED light therapy": "A short, comfortable session usually added to another treatment or run as a course on its own.",
+    "Skin analysis": "A closer look at your skin, used to decide what is worth doing and in what order. It is the starting point for everything else here.",
+    "Skin health plans": "A written plan covering what happens in the studio and what you do at home between appointments. Reviewed and adjusted as things change.",
+    "Acne treatment": "An ongoing approach rather than a single appointment, and one that is coordinated with your GP or dermatologist where that is the right thing to do.",
+    "Acne management": "An ongoing approach rather than a single appointment, and one that is coordinated with your GP or dermatologist where that is the right thing to do.",
+    "Pigmentation": "Assessed in person before anything is booked, because the right approach depends heavily on the cause. Some pigmentation is better referred on than treated here.",
+    "Rosacea": "Handled gently and slowly, with an emphasis on what not to do. Where a medical opinion is the sensible next step, you will be told so.",
+    "Anti-wrinkle injections": "A prescription treatment, so it follows a face-to-face assessment and cannot be booked from a website. What is realistic is discussed at that appointment.",
+    "Dermal fillers": "A prescription-only route that begins with an in-person assessment. If it is not the right option for you, that is what you will be told.",
+    "Skin boosters": "A course of injectable hydration treatments, assessed in person first. Spacing and number of sessions are set at consultation.",
+    "Mesotherapy": "Delivered as a course, with the schedule agreed in advance so you know what you are committing to.",
+    "PRP": "A treatment using your own blood, prepared in the studio. It requires an in-person assessment and is not suitable for everyone.",
+    "Body contouring": "A course-based treatment. What it can and cannot do is set out at consultation, in plain terms, before anything is booked.",
+    "Cryotherapy": "A short, targeted treatment. Suitability is confirmed in person first.",
+    "Lymphatic drainage": "A slow, light massage technique, often used alongside other treatments. Comfortable and low-impact.",
+    "Massage": "Unhurried, with pressure and focus agreed at the start rather than assumed.",
+    "Waxing": "Routine appointments, kept quick and matter-of-fact. Aftercare notes are given every time, not just the first.",
+    "Threading": "Precise shaping for smaller areas, usually booked as a short appointment on its own.",
+    "Brow shaping": "Shaped to suit your face rather than to a trend, and discussed before anything is removed.",
+    "Lash treatments": "A quiet appointment with your eyes closed throughout. Patch testing comes first where it applies.",
+    "Tinting": "A short appointment, patch tested in advance. Colour is chosen with you rather than for you.",
+    "Hydration facial": "A gentler treatment aimed at comfort, often chosen when the skin is not in a state to take anything stronger.",
+    "Men's skincare": "The same treatments, the same consultation, without a separate menu or a separate price list.",
+    "Teen skincare": "A cautious, minimal approach with a parent or guardian present. Often the recommendation is a simple routine and no treatment at all.",
+    "Pregnancy-safe facials": "A restricted list of treatments that are appropriate during pregnancy, confirmed against your stage and your midwife's advice.",
+    "Pre-event preparation": "Planned backwards from the date, so nothing new is tried close to it. Booked early or not at all.",
+    "Aftercare": "Written for you and for the specific treatment you had. Not a leaflet handed out at the door.",
+    "Maintenance": "Longer-spaced appointments once a course is finished, at whatever interval turns out to suit you.",
+    "Scalp treatments": "Assessed in person, and referred on to a dermatologist or trichologist where that is the more appropriate route.",
+    "Scalp and hairline consultations": "A consultation rather than a treatment. Where the right answer is a medical referral, that is what you will be given.",
+    "Post-operative skin support": "Gentle, conservative care coordinated with your surgeon, and only at the stage they are happy for it to begin.",
+    "Thread vein treatment": "Assessed in person first, because suitability varies a great deal. Usually a short course rather than one appointment.",
+    "Skin tag removal": "A short appointment. Anything that does not look straightforward is referred on rather than treated here.",
+    "Hyperhidrosis": "A prescription route that starts with a face-to-face assessment. Not something that can be booked from a page.",
+    "Eczema and dry skin": "Handled gently and in coordination with any treatment you are already under. The emphasis is on not making things worse.",
+    "Sun damage": "Assessed in person. Anything that needs a medical opinion first will be sent for one before any treatment is discussed."
+  },
+  "defaultServices": [
+    {
+      "name": "Consultation",
+      "blurb": null
+    },
+    {
+      "name": "Facials",
+      "blurb": null
+    },
+    {
+      "name": "Chemical peels",
+      "blurb": null
+    },
+    {
+      "name": "Microneedling",
+      "blurb": null
+    },
+    {
+      "name": "Laser hair removal",
+      "blurb": null
+    },
+    {
+      "name": "Skin health plans",
+      "blurb": null
+    }
+  ]
+}

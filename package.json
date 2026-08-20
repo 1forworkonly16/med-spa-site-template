@@ -1,0 +1,21 @@
+{
+  "name": "medspa-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personalised med-spa website sample. Prospect data in, a deployable four-page site out.",
+  "scripts": {
+    "example": "node make-site.mjs --data examples/maren-vale.json",
+    "serve": "node _system/serve.mjs 4173",
+    "verify": "node _system/verify.mjs",
+    "widths": "node _system/widths.mjs",
+    "contrast": "node _system/contrast.mjs",
+    "shot": "node _system/screenshot.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^25.8.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
